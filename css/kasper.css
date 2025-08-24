@@ -1098,6 +1098,7 @@ header nav .form i {
     border: 1px solid white;
     border-left: none;
     text-transform: uppercase;
+    cursor: pointer;
 }
 
 .subsecribe .container form input[type="email"]:focus,
@@ -1167,6 +1168,7 @@ header nav .form i {
     margin: 0 auto;
     width: 150px;
     height: 35px;
+    cursor: pointer;
 }
 
 .contact .content .info {
